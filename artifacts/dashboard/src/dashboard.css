@@ -41,7 +41,7 @@
 .header-logos { display: flex; align-items: center; gap: 14px; }
 .header-logos img { display: block; }
 .header-guild { height: 36px; width: auto; filter: brightness(0) invert(1); }
-.header-fidelity { height: 26px; width: auto; filter: brightness(0) invert(1); }
+.header-fidelity { height: 26px; width: auto; filter: invert(1); }
 .header-divider { width: 1px; height: 32px; background: rgba(255,255,255,.25); margin: 0 4px; }
 .header-title {
   font-family: 'Inter', sans-serif; font-weight: 500; font-size: 15px;
@@ -227,7 +227,8 @@
 }
 .cfp-footer strong { color: rgba(255,255,255,.85); font-weight: 600; }
 .cfp-footer .footer-logos { display: flex; align-items: center; gap: 18px; }
-.cfp-footer .footer-logos img { display: block; filter: brightness(0) invert(1); }
+.cfp-footer .footer-logos .guild-mark { display: block; filter: brightness(0) invert(1); }
+.cfp-footer .footer-logos .fidelity-mark { display: block; filter: invert(1); }
 .cfp-footer .footer-logos .guild-mark { height: 24px; width: auto; }
 .cfp-footer .footer-logos .fidelity-mark { height: 28px; width: auto; }
 .cfp-footer .footer-meta { text-align: right; line-height: 1.5; }
