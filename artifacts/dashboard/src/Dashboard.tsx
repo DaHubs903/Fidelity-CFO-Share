@@ -377,8 +377,8 @@ export default function Dashboard() {
                 Quarter
               </div>
               <div className="milestone-detail">
-                589 TA learners · $3.5M TA spend · CeriFi tax charges rebooked
-                to origin quarters
+                478 TA learners · $3.5M TA spend · CeriFi tax charges (under
+                $200) rebooked to origin quarters
               </div>
             </div>
             <div className="milestone">
