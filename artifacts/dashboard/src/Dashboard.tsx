@@ -569,8 +569,7 @@ export default function Dashboard() {
             Average CFP Spend per Learner — by Quarter
           </div>
           <div className="chart-card-sub">
-            Per-learner spend by payment method · TA reflects in-network
-            program costs, TR reflects exam fees and self-paced reimbursements
+            Per-learner spend by payment method
           </div>
           <div className="channel-legend" style={{ marginBottom: 8 }}>
             <div className="legend-item">
