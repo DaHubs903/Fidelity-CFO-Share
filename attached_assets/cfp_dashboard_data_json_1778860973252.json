@@ -1,0 +1,271 @@
+{
+  "pre_guild": [
+    {
+      "year": "2020",
+      "ta_spend": 0,
+      "tr_spend": 1998405,
+      "learners": 983,
+      "avg_cost": 2035,
+      "yoy_pct": null
+    },
+    {
+      "year": "2021",
+      "ta_spend": 0,
+      "tr_spend": 2299874,
+      "learners": 1102,
+      "avg_cost": 2087,
+      "yoy_pct": 15.1
+    },
+    {
+      "year": "2022",
+      "ta_spend": 0,
+      "tr_spend": 2699510,
+      "learners": 1265,
+      "avg_cost": 2134,
+      "yoy_pct": 17.4
+    }
+  ],
+  "annual": [
+    {
+      "year": "2020",
+      "ta_spend": 0,
+      "tr_spend": 1998405,
+      "learners": 983,
+      "avg_cost": 2035,
+      "yoy_pct": null
+    },
+    {
+      "year": "2021",
+      "ta_spend": 0,
+      "tr_spend": 2299874,
+      "learners": 1102,
+      "avg_cost": 2087,
+      "yoy_pct": 15.1
+    },
+    {
+      "year": "2022",
+      "ta_spend": 0,
+      "tr_spend": 2699510,
+      "learners": 1265,
+      "avg_cost": 2134,
+      "yoy_pct": 17.4
+    },
+    {
+      "year": "2023",
+      "ta_spend": 1210200,
+      "tr_spend": 3850101,
+      "learners": 1677,
+      "avg_cost": 3017,
+      "yoy_pct": 87.5
+    },
+    {
+      "year": "2024",
+      "ta_spend": 9504037,
+      "tr_spend": 4027623,
+      "learners": 2529,
+      "avg_cost": 5351,
+      "yoy_pct": 167.4
+    },
+    {
+      "year": "2025",
+      "ta_spend": 7044460,
+      "tr_spend": 3677704,
+      "learners": 2113,
+      "avg_cost": 5074,
+      "yoy_pct": -20.8
+    },
+    {
+      "year": "2026 YTD",
+      "ta_spend": 0,
+      "tr_spend": 2060718,
+      "learners": 739,
+      "avg_cost": 2789,
+      "yoy_pct": null
+    }
+  ],
+  "quarterly": [
+    {
+      "period": "Q1 2023",
+      "ta_learners": 0,
+      "ta_spend": 0,
+      "tr_learners": 540,
+      "tr_spend": 814747,
+      "total_learners": 540,
+      "total_spend": 814747,
+      "avg_per_learner": 1509,
+      "note": "CFP added to TA catalog via American College in March 2023 \u2014 minimal TA uptake in launch quarter; TR channel already active"
+    },
+    {
+      "period": "Q2 2023",
+      "ta_learners": 20,
+      "ta_spend": 97000,
+      "tr_learners": 710,
+      "tr_spend": 1101723,
+      "total_learners": 730,
+      "total_spend": 1198723,
+      "avg_per_learner": 1642,
+      "note": "American College TA enrollment gains traction: ~20 TA learners vs. 710 self-pay TR; program awareness building"
+    },
+    {
+      "period": "Q3 2023",
+      "ta_learners": 68,
+      "ta_spend": 329800,
+      "tr_learners": 592,
+      "tr_spend": 868140,
+      "total_learners": 660,
+      "total_spend": 1197940,
+      "avg_per_learner": 1815,
+      "note": "TR steady at 597; TA growing to 68 learners as American College catalog visibility increases through summer"
+    },
+    {
+      "period": "Q4 2023",
+      "ta_learners": 162,
+      "ta_spend": 783400,
+      "tr_learners": 668,
+      "tr_spend": 1065491,
+      "total_learners": 830,
+      "total_spend": 1848891,
+      "avg_per_learner": 2228,
+      "note": "Strongest 2023 quarter \u2014 TA accelerates to 162 learners ahead of Dalton/CeriFi joining catalog in January 2024"
+    },
+    {
+      "period": "Q1 2024",
+      "ta_learners": 122,
+      "ta_spend": 613895,
+      "tr_learners": 673,
+      "tr_spend": 1138383,
+      "total_learners": 795,
+      "total_spend": 1752278,
+      "avg_per_learner": 2204,
+      "note": "Dalton & CeriFi added to TA catalog Jan 2024 \u2014 TR still dominant as in-network CFP enrollment ramps up"
+    },
+    {
+      "period": "Q2 2024",
+      "ta_learners": 414,
+      "ta_spend": 3122520,
+      "tr_learners": 639,
+      "tr_spend": 1229369,
+      "total_learners": 1026,
+      "total_spend": 4351889,
+      "avg_per_learner": 4242,
+      "note": "First TA-dominant quarter; Dalton enrollment drives 414 TA learners & $3.1M TA spend \u2014 largest TA spend in 2024"
+    },
+    {
+      "period": "Q3 2024",
+      "ta_learners": 296,
+      "ta_spend": 2250440,
+      "tr_learners": 476,
+      "tr_spend": 891061,
+      "total_learners": 758,
+      "total_spend": 3141501,
+      "avg_per_learner": 4144,
+      "note": "Dual-channel steady-state; 296 TA + 472 TR learners reflect summer cohort enrollments across both channels"
+    },
+    {
+      "period": "Q4 2024",
+      "ta_learners": 874,
+      "ta_spend": 3517182,
+      "tr_learners": 432,
+      "tr_spend": 768810,
+      "total_learners": 1277,
+      "total_spend": 4285992,
+      "avg_per_learner": 3356,
+      "note": "Peak TA quarter: 874 TA learners \u2014 year-end enrollment surge & benefits deadline spending drive high TA volume"
+    },
+    {
+      "period": "Q1 2025",
+      "ta_learners": 370,
+      "ta_spend": 2777683,
+      "tr_learners": 436,
+      "tr_spend": 761194,
+      "total_learners": 795,
+      "total_spend": 3538877,
+      "avg_per_learner": 4451,
+      "note": "Near-equal channel split (370 TA vs. 430 TR); TR overtakes TA in headcount for the first time since launch"
+    },
+    {
+      "period": "Q2 2025",
+      "ta_learners": 248,
+      "ta_spend": 1748531,
+      "tr_learners": 377,
+      "tr_spend": 685770,
+      "total_learners": 621,
+      "total_spend": 2434301,
+      "avg_per_learner": 3920,
+      "note": "TA softens to 248 learners as self-pay TR grows to 392 \u2014 early signs of channel migration ahead of August removal"
+    },
+    {
+      "period": "Q3 2025",
+      "ta_learners": 335,
+      "ta_spend": 2518246,
+      "tr_learners": 425,
+      "tr_spend": 841367,
+      "total_learners": 753,
+      "total_spend": 3359613,
+      "avg_per_learner": 4462,
+      "note": "CFP removed from TA catalog Aug 2025 \u2014 final dual-channel quarter; TR elevated as transition begins mid-quarter"
+    },
+    {
+      "period": "Q4 2025",
+      "ta_learners": 0,
+      "ta_spend": 0,
+      "tr_learners": 532,
+      "tr_spend": 1389373,
+      "total_learners": 532,
+      "total_spend": 1389373,
+      "avg_per_learner": 2612,
+      "note": "First full TR-only quarter post-TA removal; 554 learners ($1.43M) confirms demand is holding in self-pay model"
+    },
+    {
+      "period": "Q1 2026",
+      "ta_learners": 0,
+      "ta_spend": 0,
+      "tr_learners": 739,
+      "tr_spend": 2060718,
+      "total_learners": 739,
+      "total_spend": 2060718,
+      "avg_per_learner": 2789,
+      "note": "Record TR quarter all-time: 730 learners / $2.06M \u2014 highest single-quarter TR headcount in program history"
+    }
+  ],
+  "milestones": [
+    {
+      "period": "2020\u20132022",
+      "label": "Pre-Guild (Edcor)",
+      "detail": "All TR. 983\u21921,265 learners. Avg cost $2,035\u2013$2,134."
+    },
+    {
+      "period": "Q1 2023",
+      "label": "American College In-Network",
+      "detail": "First full year with Guild. TA channel launches."
+    },
+    {
+      "period": "Q1 2024",
+      "label": "Dalton & CeriFi Added",
+      "detail": "TA ramp begins. Q2 2024 becomes first TA-dominant quarter."
+    },
+    {
+      "period": "Q4 2024",
+      "label": "Peak TA Quarter",
+      "detail": "874 TA learners, $3.5M TA spend \u2014 driven by year-end enrollment surge."
+    },
+    {
+      "period": "Aug 2025",
+      "label": "CFP Removed from TA",
+      "detail": "Program removed from TA catalog. Transition to TR-only begins."
+    },
+    {
+      "period": "Q1 2026",
+      "label": "Record TR Quarter",
+      "detail": "739 learners, $2.06M \u2014 highest single-quarter TR headcount ever."
+    }
+  ],
+  "kpis": {
+    "q1_2026_learners": 739,
+    "q1_2026_spend": 2060718,
+    "peak_annual_spend": 13531660,
+    "peak_annual_year": "2024",
+    "total_learners_ever": 7058,
+    "growth_2020_to_2024_pct": 577
+  }
+}
