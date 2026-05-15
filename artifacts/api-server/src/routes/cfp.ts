@@ -19,7 +19,16 @@ const ANNUAL = [
   { year: "2026 YTD", ta: 0, tr: 2060718, learners: 739, avgCost: 2789, yoy: null },
 ];
 
-const QUARTERLY = [
+interface QRaw {
+  period: string;
+  taSpend: number;
+  trSpend: number;
+  taLearners: number;
+  trLearners: number;
+  avgPerLearner: number;
+}
+
+const QUARTERLY_RAW: QRaw[] = [
   { period: "Q1'23", taSpend: 0, trSpend: 814747, taLearners: 0, trLearners: 540, avgPerLearner: 1509 },
   { period: "Q2'23", taSpend: 97000, trSpend: 1101723, taLearners: 20, trLearners: 710, avgPerLearner: 1642 },
   { period: "Q3'23", taSpend: 329800, trSpend: 868140, taLearners: 68, trLearners: 592, avgPerLearner: 1815 },
@@ -34,6 +43,12 @@ const QUARTERLY = [
   { period: "Q4'25", taSpend: 0, trSpend: 1389373, taLearners: 0, trLearners: 532, avgPerLearner: 2612 },
   { period: "Q1'26", taSpend: 0, trSpend: 2060718, taLearners: 0, trLearners: 739, avgPerLearner: 2789 },
 ];
+
+const QUARTERLY = QUARTERLY_RAW.map((q) => ({
+  ...q,
+  avgTA: q.taLearners > 0 ? Math.round(q.taSpend / q.taLearners) : null,
+  avgTR: q.trLearners > 0 ? Math.round(q.trSpend / q.trLearners) : null,
+}));
 
 const router: IRouter = Router();
 

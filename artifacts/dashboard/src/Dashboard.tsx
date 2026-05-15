@@ -42,6 +42,8 @@ interface QuarterlyRow {
   taLearners: number;
   trLearners: number;
   avgPerLearner: number;
+  avgTA: number | null;
+  avgTR: number | null;
 }
 
 interface CfpData {
@@ -567,10 +569,26 @@ export default function Dashboard() {
             Average CFP Spend per Learner — by Quarter
           </div>
           <div className="chart-card-sub">
-            TA-era avg reflects higher in-network program costs · TR-only
-            quarters show lower per-learner reimbursement amounts
+            Per-learner spend by payment method · TA reflects in-network
+            program costs, TR reflects exam fees and self-paced reimbursements
           </div>
-          <div style={{ width: "100%", height: 220 }}>
+          <div className="channel-legend" style={{ marginBottom: 8 }}>
+            <div className="legend-item">
+              <div
+                className="legend-dot"
+                style={{ background: COLORS.forest }}
+              ></div>
+              Avg TA Spend / TA Learner
+            </div>
+            <div className="legend-item">
+              <div
+                className="legend-dot"
+                style={{ background: COLORS.orange }}
+              ></div>
+              Avg TR Spend / TR Learner
+            </div>
+          </div>
+          <div style={{ width: "100%", height: 240 }}>
             <ResponsiveContainer>
               <ComposedChart
                 data={QUARTERLY}
@@ -594,22 +612,34 @@ export default function Dashboard() {
                     style: { fontSize: 10, fill: "#555" },
                   }}
                 />
-                <Tooltip formatter={(val: number) => [fmtK(val), "Avg"]} />
-                <Area
+                <Tooltip
+                  formatter={(val: number, name: string) => [fmtK(val), name]}
+                />
+                <Line
                   type="monotone"
-                  dataKey="avgPerLearner"
-                  stroke="none"
-                  fill="rgba(56,98,189,.06)"
+                  dataKey="avgTA"
+                  name="Avg TA Spend / TA Learner"
+                  stroke={COLORS.forest}
+                  strokeWidth={2}
+                  connectNulls={false}
+                  dot={{
+                    r: 4,
+                    fill: COLORS.forest,
+                    stroke: "#fff",
+                    strokeWidth: 2,
+                  }}
                   isAnimationActive={false}
                 />
                 <Line
                   type="monotone"
-                  dataKey="avgPerLearner"
-                  stroke={COLORS.sapphire}
+                  dataKey="avgTR"
+                  name="Avg TR Spend / TR Learner"
+                  stroke={COLORS.orange}
                   strokeWidth={2}
+                  connectNulls={false}
                   dot={{
                     r: 4,
-                    fill: COLORS.sapphire,
+                    fill: COLORS.orange,
                     stroke: "#fff",
                     strokeWidth: 2,
                   }}
